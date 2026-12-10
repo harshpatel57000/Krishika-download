@@ -10,16 +10,15 @@
 
   <!-- Header & Download Section -->
   <header class="py-10 px-6 text-center max-w-xl mx-auto w-full">
-    
-    <!-- Real App Icon -->
     <img 
-      src="app_icon.jpg" 
+      src="app-icon.png" 
       alt="Krishika App Icon" 
       class="w-24 h-24 rounded-3xl mx-auto mb-4 shadow-lg object-cover border border-gray-200"
     />
 
-    <h1 class="text-3xl font-extrabold text-gray-900 mb-2">Kishan Khata Book</h1>
-    <p class="text-gray-600 mb-6">Manage farm expenses, crop income, and tractor accounts simply and securely.</p>
+    <h1 class="text-3xl font-extrabold text-gray-900 mb-1">Kishan Khata Book</h1>
+    <p class="text-emerald-700 font-semibold text-base mb-2">ખેતી ખર્ચ ટ્રેકર • કિસાન ખાતા બુક</p>
+    <p class="text-gray-600 text-sm mb-6">Manage farm expenses, crop cycles, agro purchases, and reports simply and securely.</p>
     
     <!-- Direct Download Button -->
     <a href="https://github.com/harshpatel57000/FarmerExpenseTracker/releases/latest/download/Krishika.apk" 
@@ -43,8 +42,116 @@
     </div>
   </header>
 
+  <!-- Step-by-Step Visual Guide (All 8 Screens in Sequence) -->
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 py-8 w-full">
+    <div class="text-center mb-8">
+      <h2 class="text-2xl font-bold text-gray-900">How the App Works • એપ કેવી રીતે વાપરવી</h2>
+      <p class="text-sm text-gray-500 mt-1">Tap any image to view full screen • મોટું કરીને જોવા માટે ફોટો પર ક્લિક કરો</p>
+    </div>
+
+    <div class="space-y-8">
+
+      <!-- 1. Home Dashboard -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">1</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Home Dashboard • મુખ્ય ડેશબોર્ડ</h3>
+            <p class="text-xs text-gray-500">Quick access to ongoing crop expenses, farm entries, agro purchases, and reports.</p>
+          </div>
+        </div>
+        <img src="step1.png" alt="Home Dashboard" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 2. Crop Cycle Management -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">2</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Crop Cycle Management • પાક સાયકલ સંચાલન</h3>
+            <p class="text-xs text-gray-500">Start new crop seasons, track active crops, mark harvests completed, and view past crop history.</p>
+          </div>
+        </div>
+        <img src="step2.png" alt="Crop Cycle Management" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 3. Farm Expense (Labor & General) -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">3</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Farm &amp; Labor Expense • ખેતરનો સામાન્ય અને મજૂરી ખર્ચ</h3>
+            <p class="text-xs text-gray-500">Enter worker count and daily wages to auto-calculate total labor and transport costs.</p>
+          </div>
+        </div>
+        <img src="step3.png" alt="Farm and Labor Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 4. Agro Supply Expense inside Farm -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">4</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Agro Supply &amp; Spraying Expense • એગ્રો સામગ્રી અને છંટકાવ ખર્ચ</h3>
+            <p class="text-xs text-gray-500">Record fertilizer, seed, and pesticide quantities along with application labor charges.</p>
+          </div>
+        </div>
+        <img src="step4.png" alt="Agro Supply Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 5. Pesticide & Medicine Purchase -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">5</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Pesticide &amp; Medicine Purchase • ખેતી દવા ખરીદીનો ખર્ચ</h3>
+            <p class="text-xs text-gray-500">Log pack size (KG/ML), bag count, and unit price with automatic total weight and cost calculation.</p>
+          </div>
+        </div>
+        <img src="step5.png" alt="Pesticide Purchase Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 6. Manage Areas & Farms -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">6</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Manage Areas &amp; Farms • તમારા વિસ્તારો અને ખેતરો</h3>
+            <p class="text-xs text-gray-500">Organize multiple villages/areas and add individual farms with exact acreage.</p>
+          </div>
+        </div>
+        <img src="step6.png" alt="Manage Areas and Farms" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 7. Total Expense Report & PDF Export -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">7</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Detailed Expense Table &amp; PDF Report • કુલ ખર્ચ અને PDF રિપોર્ટ</h3>
+            <p class="text-xs text-gray-500">Filter records by year, crop, and farm, and download a printable PDF expense statement.</p>
+          </div>
+        </div>
+        <img src="step7.png" alt="Total Expense Table and PDF Report" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+      <!-- 8. Expense Analytics & Charts -->
+      <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-sm border border-gray-200">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-8 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center flex-shrink-0">8</span>
+          <div>
+            <h3 class="font-bold text-gray-900 text-lg">Expense Analytics &amp; Charts • ખર્ચનું વિશ્લેષણ અને ચાર્ટ</h3>
+            <p class="text-xs text-gray-500">Visual pie chart breakdown across farm upkeep, labor, seeds/fertilizer, and machinery.</p>
+          </div>
+        </div>
+        <img src="step8.png" alt="Expense Analytics and Charts" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+      </div>
+
+    </div>
+  </section>
+
   <!-- Step-by-Step Install Guide for Users -->
-  <main class="max-w-md mx-auto px-6 pb-12 w-full">
+  <main class="max-w-md mx-auto px-6 py-8 w-full">
     <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
       <h2 class="text-lg font-bold text-gray-900 mb-4">How to install on Android:</h2>
       <ol class="space-y-4 text-sm text-gray-600">
@@ -68,6 +175,25 @@
   <footer class="py-6 text-center text-xs text-gray-400 border-t border-gray-100">
     <p>© Kishan Khata Book. Direct Android delivery.</p>
   </footer>
+
+  <!-- Full-Screen Zoom Modal -->
+  <div id="imageModal" onclick="closeModal()" class="fixed inset-0 bg-black/85 z-50 hidden items-center justify-center p-4 cursor-zoom-out">
+    <img id="modalImg" src="" alt="Full Screen Preview" class="max-w-full max-h-full rounded-lg shadow-2xl" />
+  </div>
+
+  <script>
+    function openModal(src) {
+      const modal = document.getElementById('imageModal');
+      document.getElementById('modalImg').src = src;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeModal() {
+      const modal = document.getElementById('imageModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
 
 </body>
 </html>
