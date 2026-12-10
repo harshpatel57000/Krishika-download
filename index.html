@@ -11,7 +11,7 @@
   <!-- Header & Download Section -->
   <header class="py-10 px-6 text-center max-w-xl mx-auto w-full">
     <img 
-      src="app_icon.jpg" 
+      src="app_icon.jpg?v=2" 
       alt="Krishika App Icon" 
       class="w-24 h-24 rounded-3xl mx-auto mb-4 shadow-lg object-cover border border-gray-200"
     />
@@ -60,7 +60,7 @@
             <p class="text-xs text-gray-500">Quick access to ongoing crop expenses, farm entries, agro purchases, and reports.</p>
           </div>
         </div>
-        <img src="step1.png" alt="Home Dashboard" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step1.png?v=2" alt="Home Dashboard" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 2. Crop Cycle Management -->
@@ -72,7 +72,7 @@
             <p class="text-xs text-gray-500">Start new crop seasons, track active crops, mark harvests completed, and view past crop history.</p>
           </div>
         </div>
-        <img src="step2.png" alt="Crop Cycle Management" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step2.png?v=2" alt="Crop Cycle Management" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 3. Farm Expense (Labor & General) -->
@@ -84,7 +84,7 @@
             <p class="text-xs text-gray-500">Enter worker count and daily wages to auto-calculate total labor and transport costs.</p>
           </div>
         </div>
-        <img src="step3.png" alt="Farm and Labor Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step3.png?v=2" alt="Farm and Labor Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 4. Agro Supply Expense inside Farm -->
@@ -96,7 +96,7 @@
             <p class="text-xs text-gray-500">Record fertilizer, seed, and pesticide quantities along with application labor charges.</p>
           </div>
         </div>
-        <img src="step4.png" alt="Agro Supply Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step4.png?v=2" alt="Agro Supply Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 5. Pesticide & Medicine Purchase -->
@@ -108,7 +108,7 @@
             <p class="text-xs text-gray-500">Log pack size (KG/ML), bag count, and unit price with automatic total weight and cost calculation.</p>
           </div>
         </div>
-        <img src="step5.png" alt="Pesticide Purchase Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step5.png?v=2" alt="Pesticide Purchase Expense" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 6. Manage Areas & Farms -->
@@ -120,7 +120,7 @@
             <p class="text-xs text-gray-500">Organize multiple villages/areas and add individual farms with exact acreage.</p>
           </div>
         </div>
-        <img src="step6.png" alt="Manage Areas and Farms" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step6.png?v=2" alt="Manage Areas and Farms" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 7. Total Expense Report & PDF Export -->
@@ -132,7 +132,7 @@
             <p class="text-xs text-gray-500">Filter records by year, crop, and farm, and download a printable PDF expense statement.</p>
           </div>
         </div>
-        <img src="step7.png" alt="Total Expense Table and PDF Report" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step7.png?v=2" alt="Total Expense Table and PDF Report" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
       <!-- 8. Expense Analytics & Charts -->
@@ -144,7 +144,7 @@
             <p class="text-xs text-gray-500">Visual pie chart breakdown across farm upkeep, labor, seeds/fertilizer, and machinery.</p>
           </div>
         </div>
-        <img src="step8.png" alt="Expense Analytics and Charts" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
+        <img src="step8.png?v=2" alt="Expense Analytics and Charts" onclick="openModal(this.src)" class="w-full h-auto rounded-xl border border-gray-100 cursor-zoom-in hover:opacity-95 transition" />
       </div>
 
     </div>
@@ -177,7 +177,8 @@
   </footer>
 
   <!-- Full-Screen Zoom Modal -->
-  <div id="imageModal" onclick="closeModal()" class="fixed inset-0 bg-black/85 z-50 hidden items-center justify-center p-4 cursor-zoom-out">
+  <div id="imageModal" onclick="closeModal()" class="fixed inset-0 bg-black/90 z-50 hidden items-center justify-center p-4 cursor-zoom-out">
+    <button onclick="closeModal()" aria-label="Close" class="absolute top-4 right-4 bg-white/20 hover:bg-white/30 text-white rounded-full w-10 h-10 flex items-center justify-center text-2xl font-bold">&times;</button>
     <img id="modalImg" src="" alt="Full Screen Preview" class="max-w-full max-h-full rounded-lg shadow-2xl" />
   </div>
 
